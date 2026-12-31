@@ -1,4 +1,4 @@
-import 'package:first_app/pages/home_page.dart';
+import 'package:quiz_app/pages/home_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {

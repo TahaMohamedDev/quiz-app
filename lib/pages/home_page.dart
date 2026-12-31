@@ -1,7 +1,7 @@
-import 'package:first_app/models/question_item_model.dart';
-import 'package:first_app/widgets/answer_item.dart';
-import 'package:first_app/widgets/question_item.dart';
-import 'package:first_app/widgets/total_score_part.dart';
+import 'package:quiz_app/models/question_item_model.dart';
+import 'package:quiz_app/widgets/answer_item.dart';
+import 'package:quiz_app/widgets/question_item.dart';
+import 'package:quiz_app/widgets/total_score_part.dart';
 import 'package:material_ui/material_ui.dart';
 
 class HomePage extends StatefulWidget {
