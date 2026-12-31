@@ -1,4 +1,4 @@
-import 'package:first_app/models/answer_item_model.dart';
+import 'package:quiz_app/models/answer_item_model.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AnswerItem extends StatelessWidget {
